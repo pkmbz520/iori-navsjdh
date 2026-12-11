@@ -139,7 +139,7 @@
           hideHitokoto();
           return;
         hitokoto.href = 'https://19901111.xyz/66';
-        hitokoto.href = data.uuid ? `https://hitokoto.cn/?uuid=${encodeURIComponent(data.uuid)}` : 'https://hitokoto.cn/';
+        //hitokoto.href = data.uuid ? `https://hitokoto.cn/?uuid=${encodeURIComponent(data.uuid)}` : 'https://hitokoto.cn/';
         hitokoto.innerText = data.hitokoto;
       })
       .catch(hideHitokoto);
