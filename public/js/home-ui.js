@@ -133,22 +133,21 @@
         if (!res.ok) throw new Error(`Hitokoto request failed: ${res.status}`);
         return res.json();
       })
-      .then(data => {
-       .then(data => {
+     .then(data => {
   const hitokoto = document.getElementById('hitokoto_text');
   if (!hitokoto || !data?.hitokoto) {
     hideHitokoto();
     return;
   }
-  // 这里是你改的链接
-  hitokoto.href = 'https://19901111.xyz/66'; 
-  // 原来官方的链接被注释掉了
+  // 你的自定义链接
+  hitokoto.href = 'https://19901111.xyz/66';
+  // 官方链接已注释
   // hitokoto.href = data.uuid ? `https://hitokoto.cn/?uuid=${encodeURIComponent(data.uuid)}` : 'https://hitokoto.cn/';
   
   // 设置文字内容
   hitokoto.innerText = data.hitokoto;
 })
-      .catch(hideHitokoto);
+.catch(hideHitokoto);
   }
 
   function initThemeToggle() {
